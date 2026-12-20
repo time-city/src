@@ -169,10 +169,24 @@
     width: 100%;
   }
 
+  .hero-content {
+    gap: 0;
+  }
+
+  .hero-visual {
+    margin-top: 0;
+  }
+
   .hero-frame {
     justify-content: center;
     width: 100%;
     margin: 0;
+  }
+
+  .hero-photo {
+    max-height: 80vh;
+    padding: 0;
+    transform: none;
   }
 }
 
@@ -231,7 +245,7 @@
 
   .hero-quote {
     font-size: 0.95rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.75rem;
     max-width: 280px;
     /* Thu hẹp đường kẻ và khối chữ */
     border-left: none;
@@ -254,8 +268,7 @@
     width: 100%;
     display: flex;
     justify-content: center;
-    margin-top: 1.5rem;
-    /* Thay vì âm, dùng dương để đẩy ảnh model xuống, tránh che chữ */
+    margin-top: 0.5rem;
     margin-bottom: 0 !important;
     order: 2;
   }
@@ -264,15 +277,15 @@
     justify-content: center;
     width: 100%;
     margin: 0;
-    padding-top: 2rem;
+    padding-top: 0.5rem;
     display: flex;
     align-items: flex-end;
     overflow: visible;
   }
 
   .hero-photo {
-    max-width: 80vw;
-    max-height: 60vh;
+    max-width: 92vw;
+    max-height: 75vh;
     width: auto;
     height: auto;
     margin: 0 auto;
